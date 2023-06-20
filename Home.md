@@ -1,9 +1,9 @@
 Welcome to the eukaryome wiki!
 
 **Generate a list file called samples**
-
+```
 ls *_L001_R1_001.fastq.gz | cut -f 1-2 -d "_" > samples
-
+```
 **Loop for cutadapt**
 ```
 for sample in $(cat samples)
